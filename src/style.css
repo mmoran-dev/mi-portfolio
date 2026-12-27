@@ -191,7 +191,7 @@ h1 {
 
 .hero-description {
   max-width: 480px;
-  margin-bottom: 27px;
+  margin: 14px 0 27px;
   color: var(--muted);
   font-size: 15px;
   line-height: 1.8;

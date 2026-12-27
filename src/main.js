@@ -2,7 +2,7 @@ import './style.css'
 
 document.querySelector('#app').innerHTML = `
   <header class="site-header">
-    <a class="brand" href="#inicio" aria-label="Inicio">N<span>.</span></a>
+    <a class="brand" href="#inicio" aria-label="Inicio">MM<span>.</span></a>
     <nav class="main-nav" aria-label="Navegación principal">
       <a href="#proyectos">Proyectos</a>
       <a href="#sobre-mi">Sobre mí</a>
@@ -13,15 +13,16 @@ document.querySelector('#app').innerHTML = `
   <main>
     <section class="hero section-wrap" id="inicio">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> Disponible para nuevos proyectos</p>
-        <h1>Diseño y desarrollo<br>experiencias <span class="gradient-text">digitales.</span></h1>
+        <p class="eyebrow"><span class="status-dot"></span> Estudiante de Ingeniería en Informática</p>
+        <h1>HI, I'M <span class="gradient-text">MARIA.</span></h1>
+        <h2>Aprendiendo, <span class="gradient-text">creando</span> y desarrollando.</h2>
         <p class="hero-description">Soy estudiante de Ingeniería en Informática y estoy aprendiendo a crear experiencias web. Me interesa la programación, resolver problemas y seguir desarrollando mis habilidades.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="#proyectos">Ver proyectos <span aria-hidden="true">↘</span></a>
           <a class="text-link" href="#sobre-mi">Conoceme un poco <span aria-hidden="true">→</span></a>
         </div>
         <div class="hero-meta">
-          <span>Diseño UI/UX</span><span>Desarrollo frontend</span><span>Buenos Aires, AR</span>
+          <span>Estudiante de Informática</span><span>Desarrollo web</span><span>Buenos Aires, AR</span>
         </div>
       </div>
 
@@ -119,7 +120,7 @@ document.querySelector('#app').innerHTML = `
   </main>
 
   <footer class="site-footer section-wrap">
-    <a class="brand" href="#inicio" aria-label="Volver al inicio">N<span>.</span></a>
+    <a class="brand" href="#inicio" aria-label="Volver al inicio">MM<span>.</span></a>
     <p>Diseñado con intención. Desarrollado con cuidado.</p>
     <span>© <span id="year"></span></span>
   </footer>
