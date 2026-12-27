@@ -16,7 +16,7 @@ document.querySelector('#app').innerHTML = `
         <p class="eyebrow"><span class="status-dot"></span> Estudiante de Ingeniería en Informática</p>
         <h1>HI, I'M <span class="gradient-text">MARIA.</span></h1>
         <h2>Aprendiendo, <span class="gradient-text">creando</span> y desarrollando.</h2>
-        <p class="hero-description">Soy estudiante de Ingeniería en Informática y estoy aprendiendo a crear experiencias web. Me interesa la programación, resolver problemas y seguir desarrollando mis habilidades.</p>
+        <p class="hero-description">Soy estudiante de Ingeniería en Informática, interesada en la programación, el desarrollo web y las nuevas tecnologías.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="#proyectos">Ver proyectos <span aria-hidden="true">↘</span></a>
           <a class="text-link" href="#sobre-mi">Conoceme un poco <span aria-hidden="true">→</span></a>
@@ -101,12 +101,12 @@ document.querySelector('#app').innerHTML = `
     <section class="about section-wrap" id="sobre-mi">
       <div class="about-intro">
         <p class="eyebrow">Un poco sobre mí</p>
-        <h2>La tecnología también puede sentirse <span class="gradient-text">humana.</span></h2>
+        <h2>Mi camino en la <span class="gradient-text">tecnología.</span></h2>
       </div>
       <div class="about-copy">
-        <p>Me gusta transformar ideas complejas en experiencias simples. Trabajo de punta a punta: desde entender el problema y pensar la interfaz hasta llevarla a código.</p>
-        <p>Busco el equilibrio entre forma y función, con atención a los detalles que hacen que un producto se sienta intuitivo y propio.</p>
-        <div class="skill-list"><span>Diseño de producto</span><span>Interfaces web</span><span>JavaScript</span><span>Prototipado</span></div>
+        <p>Soy estudiante de Ingeniería en Informática y me interesa la programación y el desarrollo de software. Me gusta entender cómo funcionan las cosas, analizar problemas y buscar soluciones.</p>
+        <p>Actualmente estoy ampliando mis conocimientos y poniendo en práctica lo que aprendo a través de distintos proyectos. Mi objetivo es seguir creciendo, adquirir experiencia y desarrollarme profesionalmente en el área IT.</p>
+        <div class="skill-list"><span>HTML y CSS (en aprendizaje)</span><span>JavaScript (conocimientos básicos)</span><span>Python y C (conocimientos básicos)</span><span>Git y GitHub</span></div>
       </div>
     </section>
 
@@ -114,7 +114,7 @@ document.querySelector('#app').innerHTML = `
       <div class="contact-card">
         <div class="contact-orb"></div>
         <div class="contact-copy"><p class="eyebrow">¿Tenés algo en mente?</p><h2>Hagamos algo<br><span class="gradient-text">bueno juntos.</span></h2></div>
-        <a class="button button-light" href="mailto:hola@tuportfolio.com">Empezar una charla <span aria-hidden="true">↗</span></a>
+        <a class="button button-light" href="mari0212@gmail.com">Contactame <span aria-hidden="true">↗</span></a>
       </div>
     </section>
   </main>
