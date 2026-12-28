@@ -60,7 +60,7 @@ document.querySelector('#app').innerHTML = `
         <h2>Mi camino en la <span class="gradient-text">tecnología.</span></h2>
       </div>
       <div class="about-copy">
-        <p>Soy estudiante de Ingeniería en Informática y me interesa la programación y el desarrollo de software. Me gusta entender cómo funcionan las cosas, analizar problemas y buscar soluciones.</p>
+        <p>Soy estudiante de Ingeniería en Informática. Me interesa la programación y el desarrollo de software. Me gusta entender cómo funcionan las cosas, analizar problemas y buscar soluciones.</p>
         <p>Actualmente estoy ampliando mis conocimientos y poniendo en práctica lo que aprendo a través de distintos proyectos. Mi objetivo es seguir creciendo, adquirir experiencia y desarrollarme profesionalmente en el área IT.</p>
       </div>
     </section>
