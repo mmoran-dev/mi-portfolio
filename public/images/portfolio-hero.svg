@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" fill="none">
+  <defs>
+    <radialGradient id="ambient" cx="0" cy="0" r="1" gradientTransform="matrix(0 260 -410 0 490 340)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5429C8" stop-opacity=".34"/>
+      <stop offset=".52" stop-color="#163D9D" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#080A18" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="screen-frame" x1="290" x2="705" y1="111" y2="394" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B18BFF"/>
+      <stop offset=".52" stop-color="#5144B9"/>
+      <stop offset="1" stop-color="#37B9EF"/>
+    </linearGradient>
+    <linearGradient id="screen-fill" x1="390" x2="693" y1="124" y2="374" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111A39"/>
+      <stop offset="1" stop-color="#070D20"/>
+    </linearGradient>
+    <linearGradient id="keyboard-fill" x1="270" x2="760" y1="360" y2="460" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#362A7B"/>
+      <stop offset=".5" stop-color="#171D42"/>
+      <stop offset="1" stop-color="#11678F"/>
+    </linearGradient>
+    <linearGradient id="front-edge" x1="375" x2="750" y1="441" y2="497" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8060E8"/>
+      <stop offset=".55" stop-color="#29366D"/>
+      <stop offset="1" stop-color="#35B8DB"/>
+    </linearGradient>
+    <linearGradient id="code-purple" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#C09AFF"/>
+      <stop offset="1" stop-color="#6D67FF"/>
+    </linearGradient>
+    <linearGradient id="code-cyan" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#72F2E3"/>
+      <stop offset="1" stop-color="#4DA9FF"/>
+    </linearGradient>
+    <filter id="soft-glow" x="80" y="24" width="800" height="570" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <filter id="small-glow" x="0" y="0" width="960" height="640" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+    <clipPath id="screen-clip">
+      <path d="m340 126 354-70 68 251-355 70-67-251Z"/>
+    </clipPath>
+    <clipPath id="keyboard-clip">
+      <path d="m413 394 361-72 101 55-359 88-103-71Z"/>
+    </clipPath>
+  </defs>
+
+  <ellipse cx="492" cy="344" fill="url(#ambient)" rx="405" ry="260"/>
+  <ellipse cx="503" cy="395" stroke="#7186FF" stroke-opacity=".22" stroke-width="1.5" rx="340" ry="104" transform="rotate(-8 503 395)"/>
+  <ellipse cx="503" cy="395" stroke="#8A5CFF" stroke-dasharray="2 12" stroke-linecap="round" stroke-opacity=".45" rx="382" ry="137" transform="rotate(-8 503 395)"/>
+
+  <path d="m312 120 381-76 82 276-381 76-82-276Z" fill="#6C4FE2" opacity=".34" filter="url(#soft-glow)"/>
+  <path d="m327 113 362-72c8-2 16 3 19 11l76 252c2 9-3 17-11 19l-360 72c-9 2-17-3-19-11l-76-252c-3-9 2-17 11-19Z" fill="url(#screen-frame)" stroke="#BCA6FF" stroke-opacity=".72" stroke-width="2"/>
+  <path d="m340 126 354-70 68 251-355 70-67-251Z" fill="url(#screen-fill)"/>
+  <g clip-path="url(#screen-clip)">
+    <path d="m327 120 370-73" stroke="#B49AFF" stroke-opacity=".26" stroke-width="28"/>
+    <circle cx="356" cy="117" r="5" fill="#FF7187"/>
+    <circle cx="374" cy="113" r="5" fill="#FFD35C"/>
+    <circle cx="392" cy="109" r="5" fill="#56E2B8"/>
+    <text x="356" y="158" fill="#8791B6" font-family="monospace" font-size="12">01</text>
+    <text x="384" y="158" fill="url(#code-cyan)" font-family="monospace" font-size="16">const createPortfolio = () =&gt; {</text>
+    <text x="356" y="193" fill="#8791B6" font-family="monospace" font-size="12">02</text>
+    <text x="384" y="193" fill="#F2B7FF" font-family="monospace" font-size="15">return {</text>
+    <text x="356" y="228" fill="#8791B6" font-family="monospace" font-size="12">03</text>
+    <text x="401" y="228" fill="url(#code-purple)" font-family="monospace" font-size="15">ideas: "learn &amp; build",</text>
+    <text x="356" y="263" fill="#8791B6" font-family="monospace" font-size="12">04</text>
+    <text x="401" y="263" fill="url(#code-cyan)" font-family="monospace" font-size="15">future: keepCreating()</text>
+    <text x="356" y="298" fill="#8791B6" font-family="monospace" font-size="12">05</text>
+    <text x="384" y="298" fill="#F2B7FF" font-family="monospace" font-size="15">};</text>
+    <path d="m345 173 359-72M353 208l359-72M361 243l359-72M369 278l359-72" stroke="#9DAAFF" stroke-opacity=".07"/>
+  </g>
+  <path d="m340 126 354-70 68 251-355 70-67-251Z" stroke="#D3C7FF" stroke-opacity=".38" stroke-width="1.5"/>
+  <circle cx="578" cy="366" r="4" fill="#9A8BFF"/>
+
+  <path d="m413 394 361-72 101 55-359 88-103-71Z" fill="url(#keyboard-fill)" stroke="#8B88FF" stroke-opacity=".75" stroke-width="2"/>
+  <g clip-path="url(#keyboard-clip)" stroke="#B4C5FF" stroke-opacity=".28" stroke-width="2">
+    <path d="m431 405 361-72M448 418l361-72M466 431l361-72M484 444l361-72"/>
+    <path d="m465 385 44 73M511 376l46 73M557 367l47 73M604 358l48 73M651 349l49 73M698 340l49 73"/>
+  </g>
+  <path d="m551 423 93-19 31 17-94 22-30-20Z" fill="#101A3A" stroke="#7C8BFF" stroke-opacity=".48"/>
+  <path d="m413 394 103 71 359-88-15 25-338 81-130-79 21-10Z" fill="url(#front-edge)" stroke="#9D8DFF" stroke-opacity=".62" stroke-width="1.5"/>
+  <path d="m516 465 359-88" stroke="#A7E8FF" stroke-opacity=".4" stroke-width="2"/>
+
+  <g opacity=".9">
+    <path d="M173 267h48M197 243v48" stroke="url(#code-cyan)" stroke-linecap="round" stroke-width="3"/>
+    <path d="m774 177 13 13-13 13M800 203l-13 13" stroke="url(#code-purple)" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+    <circle cx="190" cy="452" r="5" fill="#65E5EA" filter="url(#small-glow)"/>
+    <circle cx="190" cy="452" r="2.5" fill="#A2FFFF"/>
+    <circle cx="760" cy="484" r="4" fill="#A78BFA" filter="url(#small-glow)"/>
+    <circle cx="760" cy="484" r="2" fill="#D5B8FF"/>
+  </g>
+  <path d="m786 382 15-9 15 9v18l-15 9-15-9v-18Z" fill="#38BFE9" fill-opacity=".12" stroke="#63D7FF" stroke-opacity=".62"/>
+  <path d="m801 373 15 9-15 9-15-9 15-9Z" fill="#74E5F0" fill-opacity=".38"/>
+  <path d="M801 391v18" stroke="#63D7FF" stroke-opacity=".65"/>
+  <path d="m204 323 10-6 10 6v12l-10 6-10-6v-12Z" fill="#9D7AFF" fill-opacity=".16" stroke="#B49AFF" stroke-opacity=".65"/>
+  <path d="m214 317 10 6-10 6-10-6 10-6Z" fill="#C5A3FF" fill-opacity=".38"/>
+  <path d="M214 329v12" stroke="#B49AFF" stroke-opacity=".68"/>
+</svg>
