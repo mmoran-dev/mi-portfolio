@@ -31,7 +31,7 @@ document.querySelector('#app').innerHTML = `
           <div class="hero-scene-glow" aria-hidden="true"></div>
           <img
             class="hero-image"
-            src="/images/portfolio-3d.png"
+            src="/mi-portfolio/images/portfolio-3d.png"
             alt="Ilustración 3D de una computadora con elementos de programación en tonos violetas y azules"
           />
           <div class="hero-code-window" aria-hidden="true">
