@@ -2,100 +2,38 @@ import './style.css'
 
 document.querySelector('#app').innerHTML = `
   <header class="site-header">
-    <a class="brand" href="#inicio" aria-label="Inicio">MM<span>.</span></a>
+    <a class="brand" href="#inicio" aria-label="Maria Morán, inicio">MARIA <span>MORÁN</span></a>
     <nav class="main-nav" aria-label="Navegación principal">
       <a href="#proyectos">Proyectos</a>
       <a href="#sobre-mi">Sobre mí</a>
-      <a class="nav-contact" href="#contacto">Hablemos <span aria-hidden="true">↗</span></a>
+      <a class="nav-contact" href="#contacto">Contactame <span aria-hidden="true">↗</span></a>
     </nav>
   </header>
 
   <main>
     <section class="hero section-wrap" id="inicio">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> Estudiante de Ingeniería en Informática</p>
-        <h1>HI, I'M <span class="gradient-text">MARIA.</span></h1>
+        <p class="eyebrow"><span class="status-dot"></span> Programación y tecnología</p>
+        <h1>HI, I'M <span class="gradient-text">MARIA.<span class="wave" aria-hidden="true">👋</span></span></h1>
         <h2>Aprendiendo, <span class="gradient-text">creando</span> y desarrollando.</h2>
-        <p class="hero-description">Soy estudiante de Ingeniería en Informática, interesada en la programación, el desarrollo web y las nuevas tecnologías.</p>
+        <p class="hero-description">Me interesa la programación, el desarrollo web y las nuevas tecnologías. Disfruto aprender cosas nuevas, resolver problemas y llevar mis ideas a proyectos.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="#proyectos">Ver proyectos <span aria-hidden="true">↘</span></a>
           <a class="text-link" href="#sobre-mi">Conoceme un poco <span aria-hidden="true">→</span></a>
         </div>
         <div class="hero-meta">
-          <span>Estudiante de Informática</span><span>Desarrollo web</span><span>Buenos Aires, AR</span>
+          <span>Programación</span><span>Desarrollo web</span><span>Buenos Aires, AR</span>
         </div>
       </div>
 
-      <div class="hero-art" aria-label="Composición abstracta de interfaces digitales">
-        <div class="art-glow"></div>
-        <div class="art-window">
-          <div class="window-top"><span></span><span></span><span></span><i>studio / overview</i></div>
-          <div class="window-body">
-            <div class="art-sidebar"><b></b><span></span><span></span><span></span></div>
-            <div class="art-content">
-              <div class="art-heading"><span></span><b></b></div>
-              <div class="art-summary"><i></i><i></i><i></i></div>
-              <div class="art-chart">
-                <div class="chart-label"><span></span><b></b></div>
-                <svg viewBox="0 0 360 112" role="presentation" aria-hidden="true">
-                  <defs><linearGradient id="chartFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#8B5CF6" stop-opacity=".28"/><stop offset="1" stop-color="#3B82F6" stop-opacity="0"/></linearGradient></defs>
-                  <path d="M0 91 C24 82 31 88 53 69 S88 76 112 57 143 65 166 43 198 61 222 35 255 50 277 26 310 38 335 13 348 22 360 7 V112 H0Z" fill="url(#chartFill)"/>
-                  <path d="M0 91 C24 82 31 88 53 69 S88 76 112 57 143 65 166 43 198 61 222 35 255 50 277 26 310 38 335 13 348 22 360 7" fill="none" stroke="#8B5CF6" stroke-width="2.5" stroke-linecap="round"/>
-                </svg>
-              </div>
-              <div class="art-footer"><span></span><span></span><span></span></div>
-            </div>
-          </div>
-        </div>
-        <div class="art-tag"><span class="tag-spark">✳</span> ideas en movimiento</div>
-        <div class="art-index">01 <span>/</span> 04</div>
+      <div class="hero-art">
+        <img
+          class="hero-image"
+          src="/images/portfolio-3d.png"
+          alt="Ilustración 3D de una computadora con elementos de programación en tonos violetas y azules"
+        />
       </div>
       <a class="scroll-cue" href="#proyectos"><span></span> Deslizá para explorar</a>
-    </section>
-
-    <section class="projects section-wrap" id="proyectos">
-      <div class="section-heading">
-        <div><p class="eyebrow">Una selección de trabajo</p><h2>Proyectos <span class="muted-heading">destacados</span></h2></div>
-        <span class="section-count">01 — 03</span>
-      </div>
-      <div class="project-grid">
-        <article class="project-card project-large">
-          <div class="project-visual visual-commerce">
-            <div class="commerce-browser">
-              <div class="mini-top"><span></span><span></span><span></span><i>atelier.shop</i></div>
-              <div class="commerce-content">
-                <div class="commerce-nav"><b>atelier</b><span>CATÁLOGO　 COLECCIÓN　 NOSOTROS</span><i>◌　⌕</i></div>
-                <div class="commerce-hero"><div><small>NUEVA TEMPORADA / 2025</small><b>Menos, pero<br>mejor.</b><span>Objetos cotidianos con intención.</span><i>Explorar colección　↗</i></div><div class="vase vase-one"></div><div class="vase vase-two"></div></div>
-              </div>
-            </div>
-          </div>
-          <div class="project-info"><div><span class="project-type">E-commerce · UI/UX</span><h3>Atelier Objects</h3></div><span class="project-arrow" aria-hidden="true">↗</span></div>
-        </article>
-        <article class="project-card">
-          <div class="project-visual visual-dashboard">
-            <div class="dash-card">
-              <div class="dash-title"><span>Resumen mensual</span><b>•••</b></div>
-              <div class="dash-total">$ 24.680 <small>+12,8%</small></div>
-              <div class="dash-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-              <div class="dash-legend"><span>Ingresos</span><span>Este mes</span></div>
-            </div>
-            <div class="dash-note"><b>↗</b><span>Todo en<br>un vistazo</span></div>
-          </div>
-          <div class="project-info"><div><span class="project-type">Producto digital · Dashboard</span><h3>Northstar Finance</h3></div><span class="project-arrow" aria-hidden="true">↗</span></div>
-        </article>
-        <article class="project-card">
-          <div class="project-visual visual-mobile">
-            <div class="phone-card">
-              <div class="phone-notch"></div><div class="phone-greeting"><small>BUEN DÍA, SOFI</small><b>Tu espacio,<br>a tu ritmo.</b></div>
-              <div class="phone-image"><div class="sun"></div><div class="hill hill-back"></div><div class="hill hill-front"></div></div>
-              <div class="phone-bottom"><span>◉　◌　＋　⌂</span></div>
-            </div>
-            <div class="mobile-label">Pausa<br>con intención</div>
-          </div>
-          <div class="project-info"><div><span class="project-type">App mobile · Bienestar</span><h3>Pausa App</h3></div><span class="project-arrow" aria-hidden="true">↗</span></div>
-        </article>
-      </div>
-      <p class="projects-note">Una muestra conceptual de distintas formas de resolver problemas digitales.</p>
     </section>
 
     <section class="about section-wrap" id="sobre-mi">
@@ -106,7 +44,151 @@ document.querySelector('#app').innerHTML = `
       <div class="about-copy">
         <p>Soy estudiante de Ingeniería en Informática y me interesa la programación y el desarrollo de software. Me gusta entender cómo funcionan las cosas, analizar problemas y buscar soluciones.</p>
         <p>Actualmente estoy ampliando mis conocimientos y poniendo en práctica lo que aprendo a través de distintos proyectos. Mi objetivo es seguir creciendo, adquirir experiencia y desarrollarme profesionalmente en el área IT.</p>
-        <div class="skill-list"><span>HTML y CSS (en aprendizaje)</span><span>JavaScript (conocimientos básicos)</span><span>Python y C (conocimientos básicos)</span><span>Git y GitHub</span></div>
+      </div>
+    </section>
+
+    <section class="tools-section section-wrap" id="herramientas">
+      <div class="section-heading">
+        <div><p class="eyebrow">Tecnología que uso</p><h2>Herramientas y tecnologías</h2></div>
+      </div>
+      <div class="tool-groups">
+        <div class="tool-group">
+          <h3 class="tool-category">Lenguajes y tecnologías</h3>
+          <div class="tool-grid">
+            <div class="tool-item">
+              <svg class="tool-icon icon-html" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#E44D26" d="M1.5 0h21l-1.91 21.6L12 24l-8.59-2.4L1.5 0Z"/>
+                <path fill="#F16529" d="M12 22.2l6.94-1.93L20.57 1.8H12v20.4Z"/>
+                <path fill="#EBEBEB" d="M12 10.1H8.5l-.24-2.65H12V4.86H5.4l.71 7.94H12zm0 6.72h-.01l-2.93-.79-.19-2.1H6.21l.37 4.12 5.41 1.5H12z"/>
+                <path fill="#FFF" d="M12 10.1v2.7h3.23l-.31 3.23-2.92.79v2.81l5.42-1.5.73-8.03H12zm0-5.24v2.59h6.36l.22-2.59H12z"/>
+              </svg>
+              <span>HTML</span>
+            </div>
+            <div class="tool-item">
+              <svg class="tool-icon icon-css" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#1572B6" d="M1.5 0h21l-1.91 21.6L12 24l-8.59-2.4L1.5 0Z"/>
+                <path fill="#33A9DC" d="M12 22.2l6.94-1.93L20.57 1.8H12v20.4Z"/>
+                <path fill="#EBEBEB" d="M5.4 4.86h13.2l-.24 2.59H8.28l.24 2.65h9.6l-.71 7.94L12 19.54l-5.41-1.5-.37-4.12h2.66l.19 2.1 2.93.79 2.92-.79.31-3.23H6.11z"/>
+              </svg>
+              <span>CSS</span>
+            </div>
+            <div class="tool-item">
+              <svg class="tool-icon icon-javascript" viewBox="0 0 24 24" aria-hidden="true">
+                <rect width="24" height="24" rx="3" fill="#F7DF1E"/>
+                <text x="4" y="19" fill="#171717" font-family="Arial, sans-serif" font-size="13" font-weight="700">JS</text>
+              </svg>
+              <span>JavaScript</span>
+            </div>
+            <div class="tool-item">
+              <svg class="tool-icon icon-python" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#3776AB" d="M12 2c-5 0-5 2-5 2v3h5v1H5S2 8 2 12s3 4 3 4h3v-3c0-2 2-3 4-3h4c2 0 3-1 3-3V5c0-2-2-3-7-3Z"/>
+                <path fill="#FFD43B" d="M12 22c5 0 5-2 5-2v-3h-5v-1h7s3 0 3-4-3-4-3-4h-3v3c0 2-2 3-4 3H8c-2 0-3 1-3 3v2c0 2 2 3 7 3Z"/>
+                <circle cx="10" cy="5" r="1" fill="#FFF"/>
+                <circle cx="14" cy="19" r="1" fill="#FFF"/>
+              </svg>
+              <span>Python</span>
+            </div>
+            <div class="tool-item">
+              <svg class="tool-icon icon-c" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#659AD2" d="m12 1 10 5.5v11L12 23 2 17.5v-11L12 1Z"/>
+                <text x="7" y="17" fill="#FFF" font-family="Arial, sans-serif" font-size="13" font-weight="700">C</text>
+              </svg>
+              <span>C</span>
+            </div>
+            <div class="tool-item">
+              <svg class="tool-icon icon-sqlite" viewBox="0 0 24 24" aria-hidden="true">
+                <ellipse cx="12" cy="5" rx="8" ry="3" fill="none" stroke="#78A9FF" stroke-width="2"/>
+                <path d="M4 5v13c0 1.66 3.58 3 8 3s8-1.34 8-3V5M4 11c0 1.66 3.58 3 8 3s8-1.34 8-3" fill="none" stroke="#78A9FF" stroke-width="2"/>
+                <path d="M14 4c1.4-2.1 3.2-2.4 4.6-2.1-1 1-1.6 2.1-2.2 3.2" fill="none" stroke="#B49AFF" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+              <span>SQLite</span>
+            </div>
+          </div>
+        </div>
+        <div class="tool-group">
+          <h3 class="tool-category">Herramientas</h3>
+          <div class="tool-grid tool-grid-compact">
+            <div class="tool-item">
+              <svg class="tool-icon icon-vscode" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#007ACC" d="m17.1.1-9.8 8.9-4.5-3.5L.5 7.9 5.3 12l-4.8 4.1 2.3 2.4 4.5-3.5 9.8 8.9 5.9-2.4v-19L17.1.1Zm0 5.4v13L10.3 12l6.8-6.5Z"/>
+              </svg>
+              <span>Visual Studio Code</span>
+            </div>
+            <div class="tool-item">
+              <svg class="tool-icon icon-git" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M7 5v14M7 8c0 4 10 1 10 7" fill="none" stroke="#F05032" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="7" cy="5" r="2.5" fill="#F05032"/>
+                <circle cx="7" cy="19" r="2.5" fill="#F05032"/>
+                <circle cx="17" cy="15" r="2.5" fill="#F05032"/>
+              </svg>
+              <span>Git</span>
+            </div>
+            <div class="tool-item">
+              <svg class="tool-icon icon-github" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#F8FAFC" d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.5-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.9 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11 11 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3Z"/>
+              </svg>
+              <span>GitHub</span>
+            </div>
+            <div class="tool-item">
+              <svg class="tool-icon icon-canva" viewBox="0 0 24 24" aria-hidden="true">
+                <defs><linearGradient id="canva-gradient" x1="0" x2="1" y1="1" y2="0"><stop stop-color="#00C4CC"/><stop offset="1" stop-color="#7D2AE8"/></linearGradient></defs>
+                <circle cx="12" cy="12" r="10" fill="none" stroke="url(#canva-gradient)" stroke-width="2.5"/>
+                <path d="M15.5 8.2a5 5 0 1 0 0 7.6" fill="none" stroke="url(#canva-gradient)" stroke-linecap="round" stroke-width="2.5"/>
+              </svg>
+              <span>Canva</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects section-wrap" id="proyectos">
+      <div class="section-heading">
+        <div><p class="eyebrow">Proyectos</p><h2>Mis proyectos</h2></div>
+        <span class="section-count">01 — 03</span>
+      </div>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-visual visual-hair" data-index="01" aria-hidden="true"></div>
+          <div class="project-info">
+            <div class="project-details">
+              <span class="project-type">Proyecto individual · Fundación Pescar</span>
+              <h3>Fashion Hair</h3>
+              <p class="project-description">Sistema de gestión de turnos para una peluquería, donde los clientes pueden consultar servicios, precios y disponibilidad.</p>
+              <div class="project-technologies" aria-label="Tecnologías">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+            </div>
+            <span class="project-status">En proceso</span>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-visual visual-taekwondo" data-index="02" aria-hidden="true"></div>
+          <div class="project-info">
+            <div class="project-details">
+              <span class="project-type">Proyecto personal</span>
+              <h3>Escuela de Taekwondo</h3>
+              <p class="project-description">Sitio web informativo para una escuela de taekwondo, con secciones de clases, horarios y contacto.</p>
+              <div class="project-technologies" aria-label="Tecnologías">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+            </div>
+            <span class="project-status">En proceso</span>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-visual visual-inventory" data-index="03" aria-hidden="true"></div>
+          <div class="project-info">
+            <div class="project-details">
+              <span class="project-type">Proyecto individual</span>
+              <h3>Gestión de inventario</h3>
+              <p class="project-description">Sistema de gestión de inventario que permite registrar, visualizar, actualizar, eliminar y buscar productos, además de generar reportes de stock.</p>
+              <div class="project-technologies" aria-label="Tecnologías">
+                <span>Python</span><span>SQLite</span>
+              </div>
+            </div>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -127,3 +209,33 @@ document.querySelector('#app').innerHTML = `
 `
 
 document.querySelector('#year').textContent = new Date().getFullYear()
+
+const starField = document.createElement('div')
+starField.className = 'starfield'
+starField.setAttribute('aria-hidden', 'true')
+
+for (let index = 0; index < 100; index += 1) {
+  const star = document.createElement('span')
+  const size = 1 + Math.random() * 2
+
+  star.classList.add('star')
+  if (index % 17 === 0) star.classList.add('star-purple')
+  if (index % 19 === 0) star.classList.add('star-blue')
+  if (index % 7 === 0) star.classList.add('star-drifting')
+
+  star.style.setProperty('--star-x', `${Math.random() * 100}%`)
+  star.style.setProperty('--star-y', `${Math.random() * 100}%`)
+  star.style.setProperty('--star-size', `${size}px`)
+  star.style.setProperty('--star-opacity', `${0.45 + Math.random() * 0.55}`)
+  star.style.setProperty('--star-opacity-low', `${0.15 + Math.random() * 0.25}`)
+  star.style.setProperty('--twinkle-duration', `${3 + Math.random() * 5}s`)
+  star.style.setProperty('--twinkle-delay', `${Math.random() * -8}s`)
+  star.style.setProperty('--drift-duration', `${18 + Math.random() * 22}s`)
+  star.style.setProperty('--drift-delay', `${Math.random() * -20}s`)
+  star.style.setProperty('--drift-x', `${Math.random() * 12 - 6}px`)
+  star.style.setProperty('--drift-y', `${Math.random() * 12 - 6}px`)
+
+  starField.append(star)
+}
+
+document.querySelector('#app').prepend(starField)
