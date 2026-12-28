@@ -27,11 +27,29 @@ document.querySelector('#app').innerHTML = `
       </div>
 
       <div class="hero-art">
-        <img
-          class="hero-image"
-          src="/images/portfolio-3d.png"
-          alt="Ilustración 3D de una computadora con elementos de programación en tonos violetas y azules"
-        />
+        <div class="hero-scene">
+          <div class="hero-scene-glow" aria-hidden="true"></div>
+          <img
+            class="hero-image"
+            src="/images/portfolio-3d.png"
+            alt="Ilustración 3D de una computadora con elementos de programación en tonos violetas y azules"
+          />
+          <div class="hero-code-window" aria-hidden="true">
+            <div class="hero-window-bar"><i></i><i></i><i></i><span>main.js</span></div>
+            <div class="hero-code-lines">
+              <span>const create = () =&gt; {</span>
+              <span>  buildIdeas();</span>
+              <span>}</span>
+            </div>
+          </div>
+          <div class="hero-code-chip" aria-hidden="true">&lt; / &gt;</div>
+          <svg class="hero-gear" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z" />
+            <path d="m19.4 15 .1.1a1.7 1.7 0 0 1-2.4 2.4l-.1-.1a1.7 1.7 0 0 0-2.9 1.2v.2a1.7 1.7 0 0 1-3.4 0v-.2a1.7 1.7 0 0 0-2.9-1.2l-.1.1a1.7 1.7 0 1 1-2.4-2.4l.1-.1a1.7 1.7 0 0 0-1.2-2.9H4a1.7 1.7 0 0 1 0-3.4h.2a1.7 1.7 0 0 0 1.2-2.9l-.1-.1a1.7 1.7 0 1 1 2.4-2.4l.1.1a1.7 1.7 0 0 0 2.9-1.2V4a1.7 1.7 0 0 1 3.4 0v.2a1.7 1.7 0 0 0 2.9 1.2l.1-.1a1.7 1.7 0 1 1 2.4 2.4l-.1.1a1.7 1.7 0 0 0 1.2 2.9h.2a1.7 1.7 0 0 1 0 3.4h-.2a1.7 1.7 0 0 0-1.2.9Z" />
+          </svg>
+          <span class="hero-cube hero-cube-violet" aria-hidden="true"></span>
+          <span class="hero-cube hero-cube-blue" aria-hidden="true"></span>
+        </div>
       </div>
       <a class="scroll-cue" href="#proyectos"><span></span> Deslizá para explorar</a>
     </section>
@@ -192,23 +210,36 @@ document.querySelector('#app').innerHTML = `
       </div>
     </section>
 
-    <section class="contact section-wrap" id="contacto">
-      <div class="contact-card">
-        <div class="contact-orb"></div>
-        <div class="contact-copy"><p class="eyebrow">¿Tenés algo en mente?</p><h2>Hagamos algo<br><span class="gradient-text">bueno juntos.</span></h2></div>
-        <a class="button button-light" href="mari0212@gmail.com">Contactame <span aria-hidden="true">↗</span></a>
-      </div>
-    </section>
   </main>
 
-  <footer class="site-footer section-wrap">
+  <footer class="site-footer section-wrap" id="contacto">
     <a class="brand" href="#inicio" aria-label="Volver al inicio">MM<span>.</span></a>
-    <p>Diseñado con intención. Desarrollado con cuidado.</p>
-    <span>© <span id="year"></span></span>
+    <div class="footer-contact">
+      <h2>Contactame</h2>
+      <div class="contact-links" aria-label="Enlaces de contacto">
+        <a class="contact-link" href="mailto:mari0212moran@gmail.com" aria-label="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="5" width="18" height="14" rx="2"/>
+            <path d="m3 7 9 6 9-6"/>
+          </svg>
+        </a>
+        <a class="contact-link" href="https://www.linkedin.com/in/TU_PERFIL" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/>
+            <rect x="2" y="9" width="4" height="12"/>
+            <circle cx="4" cy="4" r="2"/>
+          </svg>
+        </a>
+        <a class="contact-link" href="https://github.com/mmoran-dev" aria-label="GitHub" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.5-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.9 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11 11 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3Z"/>
+          </svg>
+        </a>
+      </div>
+      <p class="footer-copyright">© 2026 Maria Morán. Todos los derechos reservados.</p>
+    </div>
   </footer>
 `
-
-document.querySelector('#year').textContent = new Date().getFullYear()
 
 const starField = document.createElement('div')
 starField.className = 'starfield'
